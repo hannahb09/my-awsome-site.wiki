@@ -5,4 +5,4 @@ Before you begin, ensure you have installed:
 -Ruby
 -Bundler
 
-## Installing Dependances
+## Installing Dependencies
